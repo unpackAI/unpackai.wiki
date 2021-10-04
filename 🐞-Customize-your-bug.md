@@ -1,4 +1,7 @@
+Please check the colab documentation as for more intuitive play with this feature
+<br>
 <a href="https://colab.research.google.com/github/raynardj/python4ml/blob/master/experiments/example_bugbook.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg"></a>
+
 # 🐞 Customize your bug
 > Bugs are, terrifying things, to be exposed to your students, especially the ones not familiar with python.
 
