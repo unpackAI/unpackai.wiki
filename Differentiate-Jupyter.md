@@ -1,5 +1,5 @@
-# Jupyter or not jupyter
-> Now we have a standardized way to differentiate 2 environments
+## Jupyter or not jupyter
+> Now we have a standardized way to differentiate 2 environments 🪐
 
 ```python
 from unpackai.utils import IS_JUPYTER
